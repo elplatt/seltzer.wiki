@@ -8,12 +8,12 @@ Tables follow the following structure:
           'title' => 'Header Title 1',
           'id' => 'css id'
           'class' => 'css class'
-          )
+          ),
         array(
           'title' => 'Header Title 2',
           'id' => 'css id'
           'class' => 'css class'
-          )
+          ),
         ...
         ),
       rows => array(
