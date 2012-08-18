@@ -1,8 +1,8 @@
 The seltzer code is organized into several layers of abstraction.  From top to bottom, the layers are:
 
-1. [[Theme Layer]]
+1. [[Theme Layer]] (HTML generation)
 2. [[Structure Layer]] ([[Tables]], [[Forms]], etc.)
-3. [[Data Layer]]
+3. [[Data Layer]] (Database communication)
 
 The Theme layer produces themed HTML from the structure layer.  Functions in this layer start with the "theme_" prefix and take Structure layer objects as input.
 
