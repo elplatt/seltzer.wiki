@@ -4,8 +4,16 @@ Tables follow the following structure:
       id => 'css id',
       class => 'css class'
       columns => array(
-        'Column Title 1',
-        'Column Title 2',
+        array(
+          'title' => 'Header Title 1',
+          'id' => 'css id'
+          'class' => 'css class'
+          )
+        array(
+          'title' => 'Header Title 2',
+          'id' => 'css id'
+          'class' => 'css class'
+          )
         ...
         ),
       rows => array(
