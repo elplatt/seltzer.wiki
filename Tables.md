@@ -1,6 +1,5 @@
 Tables follow the following structure:
 
-`
 array(
   id => 'css id',
   class => 'css class'
@@ -22,4 +21,3 @@ array(
     ),
     ...
   )
-`
