@@ -4,4 +4,5 @@ Forms are created by calling:
 
 The format for $form is:
 
-    TODO
+    array(
+    );
