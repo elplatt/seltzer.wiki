@@ -8,4 +8,5 @@ Features:
 * Easy to add functionality with modules
 
 [[Info for Users]]
+
 [[Info for Developers]]
