@@ -1,3 +1,5 @@
-Welcome to the SeltzerCRM wiki!
+Seltzer CRM is a free and open source web application for managing membership information at hackerspaces and similar membership organizations.
 
-To get started, please see the [[Code Overview]].
+[[Info for Users]]
+
+[[Info for Developers]]
