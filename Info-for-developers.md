@@ -3,3 +3,4 @@
 * [[Directory Structure]]
 * [[Core API]]
 * [[Modules]]
+* [[HOWTOs]]
