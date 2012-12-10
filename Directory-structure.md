@@ -1,4 +1,5 @@
 The files that make up SeltzerCRM are organized as follows:
+
     / - root directory, license, readme, etc.
       crm/ - The root path of the web app and front-end php files
         include/ - The php files that make up the web app
