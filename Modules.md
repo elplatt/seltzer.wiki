@@ -1,3 +1,4 @@
+* [[Contact Module]]
 * [[Member Module]]
 * [[Key Module]]
 * [[Payment Module]]
