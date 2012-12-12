@@ -1,0 +1,1 @@
+Currently, contacts are included in the [[Member Module]].  Sometime in the future, they will be split into separate modules.
