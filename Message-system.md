@@ -1,0 +1,5 @@
+The message system allows users to register notices and errors to be displayed when a page is rendered.
+
+To register an error or message, call one of the following functions:
+    error_register('This is an error message');
+    message_register('This is an informational notice');
