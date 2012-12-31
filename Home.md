@@ -7,6 +7,8 @@ Features:
 * Import/Export CSV data
 * Easy to add functionality with modules
 
+[[Get Involved]]
+
 [[Info for Users]]
 
 [[Info for Developers]]
