@@ -6,6 +6,6 @@ http://groups.google.com/group/seltzercrm-dev
 We use this mailing list for asking questions about existing features, planning new features, and discussing how the code works.  Everyone is welcome!
 
 ## Weekly Hack Sessions
-Current Hangout Link: https://plus.google.com/hangouts/_/c6c4f637b854a3a13efa2aa28bfd0d9a6935b603?authuser=0&hl=en
+Current Hangout Link: 2013-01-23: https://plus.google.com/hangouts/_/20486dfc705202e73bd8a8463cdc051f42ac3e2b?hl=en
 
 Every Wednesday from 6-8pm ET we host a Google Hangout for users and developers to chat with each other.  It's a great time to grab an issue from the issue tracker and hack on it, knowing people will be around to answer questions.  It's also a great time to ask questions about the app or the code, or to discuss feature requests and give feedback.
