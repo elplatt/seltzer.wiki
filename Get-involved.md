@@ -5,6 +5,9 @@ http://groups.google.com/group/seltzercrm-dev
 
 We use this mailing list for asking questions about existing features, planning new features, and discussing how the code works.  Everyone is welcome!
 
+## Feature Requests
+If there is a feature you would like added, please open a new github issue.  In the issue description, include the unmet need that the feature would fullfil, we may be able to think of better solutions and/or offer you a quick-fix alternative while we are working on the feature.
+
 ## Weekly Hack Sessions
 Current Hangout Link: 2013-01-23: https://plus.google.com/hangouts/_/20486dfc705202e73bd8a8463cdc051f42ac3e2b?hl=en
 
