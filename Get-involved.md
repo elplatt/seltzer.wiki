@@ -1,4 +1,4 @@
-We need you (yes you!) to help make Seltzer CRM better!  No matter what your skill set, there are things you can do to help out.  We need coders, testers, designers, documentation writers, comic relief, and more!  There are several ways to get involved:
+We need you (yes you!) to help make Seltzer CRM better!  No matter what your skill set, there are things you can do to help out.  We need coders, testers, designers, documentation writers, comic relief, and more!  See below for more info.  If you have any questions please contact ed@elplatt.com.
 
 ## Mailing List
 http://groups.google.com/group/seltzercrm-dev
