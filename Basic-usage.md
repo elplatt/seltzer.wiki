@@ -23,3 +23,4 @@ To assign a member to certain roles, click a member and then click the "Roles"
 sub-tab.
 
 ## Importing Data ##
+For information on importing CSVs of membership lists or payment data, see the [[User HOWTOs]] page.
