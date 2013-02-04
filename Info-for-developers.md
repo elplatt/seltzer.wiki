@@ -1,4 +1,5 @@
 * [[Mission Statement]]
+* [[Developer Guidelines]]
 * [[Design Principles]]
 * [[Directory Structure]]
 * [[Core API]]
