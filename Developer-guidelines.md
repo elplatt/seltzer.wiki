@@ -3,6 +3,7 @@
 * Contributors should add themselves to the CONTRIBUTORS file.
 * To encourage collaboration, please discuss new features on the dev list **before** adding them.
 * "Out of the blue" pull requests will be posted to the dev list for discussion before merging.
+* Changes to module _install() functions need to be coordinated, and **must** be discussed on the dev list or github.
 
 ## Coding standards
 * We follow [Drupal Coding Standards](http://drupal.org/coding-standards).
