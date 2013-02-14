@@ -10,3 +10,9 @@
 * We indent with spaces only, **no tabs**.
 * We use UNIX line endings.
 * If you are looking for a good editor that lets you control line endings and whitespace, try Komodo Edit.
+
+## Commit messages
+* Include issue numbers in commit messages.
+* Include a descriptive summary of 80 characters or less, ending with a period.
+* More details can go after the summary.
+* Example: "Adds javascript to focus elements with focus class, Closes #74."
