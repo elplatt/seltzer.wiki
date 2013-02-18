@@ -11,4 +11,4 @@ If you would like to modify a table defined by another module before it is rende
 To get the table structure for a table with id $table_id, call crm_get_table($table, $opts).  You usually won't need to do this because you can use theme() in most cases.
 
 # Displaying an html table
-To render a table, call theme('table', $table_id, $opts).  $table_id should be a table id string, but could also be a table structure.
+To render a table, call theme('table', $table_id, $opts).  $table_id should be a table id string, but could also be a [[Table System : Data Structure]].
