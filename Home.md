@@ -7,6 +7,8 @@ Features:
 * Import/Export CSV data
 * Easy to add functionality with modules
 
+Demo: [http://elplatt.com/seltzertest] (User: admin, Pass: beexcellent)
+
 [[Info for Users]]  
 [[Get Involved]]  
 [[Info for Developers]]  
