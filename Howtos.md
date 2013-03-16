@@ -1,4 +1,3 @@
-* [[HOWTO Install Seltzer CRM on the dev server]]
 * [[Installing Seltzer CRM]]
 * [[HOWTO Import Members]]
 * [[HOWTO Import Plans]]
