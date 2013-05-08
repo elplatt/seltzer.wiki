@@ -5,3 +5,4 @@
 * [[Core API]]
 * [[Modules]]
 * [[HOWTOs]]
+* [[Tips]]
