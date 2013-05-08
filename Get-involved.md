@@ -9,6 +9,4 @@ We use this mailing list for asking questions about existing features, planning 
 If there is a feature you would like added, please open a new github issue.  In the issue description, include the unmet need that the feature would fullfil, we may be able to think of better solutions and/or offer you a quick-fix alternative while we are working on the feature.
 
 ## Weekly Hack Sessions
-Current Hangout Link: 2013-04-24: https://plus.google.com/hangouts/_/a6394b4f346729517e6b30d5ce03981dbd47643d?authuser=0&hl=en
-
-Every Wednesday from 6-8pm ET we host a Google Hangout for users and developers to chat with each other.  It's a great time to grab an issue from the issue tracker and hack on it, knowing people will be around to answer questions.  It's also a great time to ask questions about the app or the code, or to discuss feature requests and give feedback.
+Every Wednesday from 6-8pm ET we host a Google Hangout for users and developers to chat with each other.  It's a great time to grab an issue from the issue tracker and hack on it, knowing people will be around to answer questions.  It's also a great time to ask questions about the app or the code, or to discuss feature requests and give feedback.  The link is on the [[Home]] page.
