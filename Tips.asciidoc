@@ -1,0 +1,5 @@
+Use this neat little code snippit to print a variable to the page. (helpful when dealing with large nested data structures)
+
+```php
+print "<pre>" . print_r($stuffyouwanttolookat, true) . "</pre>";
+```
