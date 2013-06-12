@@ -9,7 +9,7 @@ You'll need to ssh into your account.  On linux and OS X, you can just use "ssh"
 On Windows, you'll need a program like PuTTY.
 
 ## Create keys ##
-Note: from here on, all commands will be on the remote server, over ssh.  You'll need to create a set of ssh keys so you can connect to github.  Follow the instructions (here)[https://help.github.com/articles/generating-ssh-keys].
+Note: from here on, all commands will be on the remote server, over ssh.  You'll need to create a set of ssh keys so you can connect to github.  Follow the instructions here: https://help.github.com/articles/generating-ssh-keys .
 
 ## Clone the repo ##
 Run the following command to clone the repo and check out the dev branch:
