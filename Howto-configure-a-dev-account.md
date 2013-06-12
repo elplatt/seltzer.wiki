@@ -26,7 +26,9 @@ Then, once you have logged into your github account and go to Account Settings >
 ## Clone the repo ##
 Run the following command to clone the repo and check out the dev branch:
 
+    cd ~
     git clone git@github.com:elplatt/seltzer.git
+    cd seltzer
     git checkout dev
 
 ## Create your public_html directory ##
