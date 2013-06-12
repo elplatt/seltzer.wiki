@@ -34,14 +34,14 @@ Run the following command to clone the repo and check out the dev branch:
 ## Create your public_html directory ##
 Create your public_html directory as a symlink to the seltzer/crm directory:
 
-    ln -s seltzer/crm public_html
-    chmod a+rx seltzer/crm
+    ln -s ~/seltzer/crm ~/public_html
+    chmod a+rx ~/seltzer/crm
 
 ## Configure Seltzer ##
 Create a copy of the config file, and fill it in with your info:
 
-    cp seltzer/crm/config.sample.inc.php seltzer/crm/config.inc.php
-    nano seltzer/crm/config.inc.php
+    cp ~/seltzer/crm/config.sample.inc.php ~/seltzer/crm/config.inc.php
+    nano ~/seltzer/crm/config.inc.php
 
 ## Run the install script ##
 In your web browser on your local machine, visit your user directory: http://seltzercrm.org/~foo/install.php .  If you get an error, something is wrong, otherwise you will an page prompting you for your email and a password.  Enter your email address and choose a password to run the install script.  You can now log in with the username "admin" and your chosen password.
