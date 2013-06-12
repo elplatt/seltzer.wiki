@@ -40,7 +40,7 @@ Create your public_html directory as a symlink to the seltzer/crm directory:
 ## Configure Seltzer ##
 Create a copy of the config file, and fill it in with your info:
 
-    cp seltzer/crm/sample.config.inc.php seltzer/crm/config.inc.php
+    cp seltzer/crm/config.sample.inc.php seltzer/crm/config.inc.php
     nano seltzer/crm/config.inc.php
 
 ## Run the install script ##
