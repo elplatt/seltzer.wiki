@@ -15,6 +15,14 @@ Note: from here on, all commands will be on the remote server, over ssh.  You'll
 
 Follow the instructions here: https://help.github.com/articles/generating-ssh-keys .
 
+## Create a github account and upload keys
+
+To see your public key:
+
+    cat ~/.ssh/id_rsa.pub
+
+Then, once you have logged into your github account and go to Account Settings > SSH Keys > Add key and add paste your public key in there.
+
 ## Clone the repo ##
 Run the following command to clone the repo and check out the dev branch:
 
