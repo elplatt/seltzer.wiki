@@ -1,4 +1,4 @@
-[[um_overview]]
-[[um_list of available screens]]
-[[general member]]
-[[treasurer]]
+*[[um_overview]]
+*[[um_list of available screens]]
+*[[general member]]
+*[[treasurer]]
