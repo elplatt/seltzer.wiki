@@ -1,6 +1,7 @@
 1. Create an empty MySQL database on your webserver.
 2. Download the package by going to http://github.com/elplatt/seltzer and
 clicking the "ZIP" button.
+      2a or, if using the command line/terminal, type `wget https://github.com/elplatt/seltzer/archive/<branch>.zip` where <branch> is the branch you want to download.
 3. Unzip the downloaded package.
 4. Under seltzer/crm/include, copy config.sample.inc.php to config.inc.php,
 and modify it to reflect the settings for your database and organization.
