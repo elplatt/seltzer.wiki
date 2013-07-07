@@ -44,4 +44,4 @@ Create a copy of the config file, and fill it in with your info:
     nano ~/seltzer/crm/config.inc.php
 
 ## Run the install script ##
-In your web browser on your local machine, visit your user directory: http://seltzercrm.org/~foo/install.php .  If you get an error, something is wrong, otherwise you will an page prompting you for your email and a password.  Enter your email address and choose a password to run the install script.  You can now log in with the username "admin" and your chosen password.
+In your web browser on your local machine, visit your user directory: http://seltzercrm.org/~foo/install.php .  If you get an error, something is wrong, otherwise you will get a page prompting you for your email and a password.  Enter your email address and choose a password to run the install script.  You can now log in with the username "admin" and your chosen password.
