@@ -1,7 +1,7 @@
 1. Create an empty MySQL database on your webserver.
 2. Download the package by going to http://github.com/elplatt/seltzer and
 clicking the "ZIP" button.
-21. Or, if using the command line/terminal, type `wget https://github.com/elplatt/seltzer/archive/branch.zip` where "branch" is the branch you want to download.
+   Or, if using the command line/terminal, type `wget https://github.com/elplatt/seltzer/archive/branch.zip` where "branch" is the branch you want to download.
 3. Unzip the downloaded package.
 4. Under seltzer/crm/include, copy config.sample.inc.php to config.inc.php,
 and modify it to reflect the settings for your database and organization.
@@ -11,4 +11,5 @@ and modify it to reflect the settings for your database and organization.
 8. Enter an email and choose a password for the admin user.
 9. You can now log in using "admin" as the username and the password you
 selected during installation.
+10. Optionally go to Plans > Import to upload a CSV file of existing members.  See [[HOWTO Import Plans]] for more info.
 10. Optionally go to Members > Import to upload a CSV file of existing members.  See [[HOWTO Import Members]] for more info.
