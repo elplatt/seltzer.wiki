@@ -14,7 +14,7 @@ The files that make up SeltzerCRM are organized as follows:
           core/ - The core module code
           devel/ - module containing development & debugging tools (disabled by default)
           key/ - allows for the tracking of RFID keys & assigning them to users (disabled by default)
-          member/ - The member module code
+          member/ - allows for administration of plans and assigning users to plans
           mentor/ - allows the assigning of one member to another as a mentor/protege pair (disabled by default)
           payment/ - allows the recording of payments towards membership dues
           paypal_payment/ - paypal integration into billing & payments (disabled by default)
