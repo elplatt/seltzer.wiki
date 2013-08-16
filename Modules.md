@@ -1,7 +1,7 @@
 ## Core Modules ##
 
 * [[Contact Module]] - the main data object which seltzer is built around
-* [[User Module]] - handles core login/log-out/(re)setting of passwords
+* [[User System | User Module]] - handles core login/log-out/(re)setting of passwords
 * [[Variable Module]] - catch-all module used to store strings
 * [[Member Module]] - allows for administration of plans and assigning users to plans
 
