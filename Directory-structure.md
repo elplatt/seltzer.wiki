@@ -23,4 +23,4 @@ The files that make up SeltzerCRM are organized as follows:
           variable/ - catch-all module used to store strings
         themes/ - different js & css themes (only 1 currently, default "inspire")
 
-Most of the time you will only need to modify config.inc.php to set up system wide config options, and edit fiels & folders in the modules directory
+Most of the time you will only need to modify config.inc.php to set up system wide config options, and edit files & folders in the modules directory
