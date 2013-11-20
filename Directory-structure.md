@@ -18,6 +18,8 @@ The files that make up SeltzerCRM are organized as follows:
           mentor/ - allows the assigning of one member to another as a mentor/protege pair (disabled by default)
           payment/ - allows the recording of payments towards membership dues
           paypal_payment/ - paypal integration into billing & payments (disabled by default)
+          plan_meta/ - allows the assigning of arbitrary meta data to plans (disabled by default)
+          profile_picture - alows the user to assign a profile picture using gravatar
           user/ - handles core login/log-out/(re)setting of passwords
           user_meta/ - allows the assigning of arbitrary meta data to users (disabled by default)
           variable/ - catch-all module used to store strings
