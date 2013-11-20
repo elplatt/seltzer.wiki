@@ -8,7 +8,7 @@ The basic steps to create a module are:
 3. Add a function "<module name>_install($old_revision)" (eg. "foo_install()").  This function should run any database installation code if $old_revision is 0.
 3. Optionally add an init function "<module name>_init()" to be called when the module is loaded (eg. "foo_init()".
 4. Add any data, table, form, and theme functions.
-5. Place your file in the crm/include/<module_name>/ directory (eg. crm/include/foo/).
+5. Place your file in the crm/modules/<module_name>/ directory (eg. crm/modules/foo/).
 6. Add your module to the $config_modules array in config.inc.php.  Make sure to add it after any modules it depends on.
 
 ## Modifying an Existing Module
