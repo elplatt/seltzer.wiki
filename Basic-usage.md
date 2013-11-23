@@ -9,6 +9,8 @@ all members, past and present.  Members may be filtered down to only active
 or voting members.  Each member has a link to edit or delete that member.  To
 add a new member, click the "Add" sub-tab.
 
+A video demonstrating this is [here](http://youtu.be/gU1lu7bDNdA).
+
 To manage a member's membership status, click a member, and then click the
 "Plan" sub-tab.
 
