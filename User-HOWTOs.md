@@ -3,3 +3,4 @@
 * [[HOWTO Run Billing and Accounts]]
 * [[HOWTO Import Amazon Payments]]
 * [[HOWTO Import Paypal Payments]]
+* [[HOWTO Assign Mentors]]
