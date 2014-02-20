@@ -1,6 +1,7 @@
-## Short summary
+## TL;DR
 * Talk to the dev-list or join the weekly hangout before implementing a change.
 * Submit changes as issue-specific pull requests against the dev branch.
+* Spaces and unix line endings.
 
 ## Pull requests
 * To encourage code review, submit all changes as pull requests.
