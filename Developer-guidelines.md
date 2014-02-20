@@ -1,9 +1,14 @@
+## Short summary
+* Talk to the dev-list or join the weekly hangout before implementing a change.
+* Submit changes as issue-specific pull requests against the dev branch.
+
 ## Pull requests
-* Pull requests should be made against the dev branch.
+* To encourage code review, submit all changes as pull requests.
+* Pull requests should be from an issue-specific branch to the dev branch.
+* Pull requests should be reviewed and approved by someone other than the author.
 * Contributors should add themselves to the CONTRIBUTORS file.
-* To encourage collaboration, please discuss new features on the dev list **before** adding them.
-* "Out of the blue" pull requests will be posted to the dev list for discussion before merging.
-* Changes to module _install() functions need to be coordinated, and **must** be discussed on the dev list or github.
+* All new features must be discussed on the dev list or weekly hangout before they are implemented.
+* "Out of the blue" pull requests will be rejected.
 
 ## Coding standards
 * We follow [Drupal Coding Standards](http://drupal.org/coding-standards).
