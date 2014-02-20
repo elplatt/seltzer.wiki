@@ -6,7 +6,9 @@ http://groups.google.com/group/seltzercrm-dev
 We use this mailing list for asking questions about existing features, planning new features, and discussing how the code works.  Everyone is welcome!
 
 ## Feature Requests
-If there is a feature you would like added, please open a new github issue.  In the issue description, include the unmet need that the feature would fullfil, we may be able to think of better solutions and/or offer you a quick-fix alternative while we are working on the feature.
+If there is a feature you would like added, please open a new github issue (please do not assign to a milestone).  In the issue description, include the unmet need that the feature would fullfil. For example:
+
+> I maintain key access.  I would like contact ids added to key exports so I can correlate keys with memberships.
 
 ## Weekly Hack Sessions
 Every Wednesday from 7:30-8:30pm ET we host a Google Hangout for users and developers to chat with each other.  It's a great time to grab an issue from the issue tracker and hack on it, knowing people will be around to answer questions.  It's also a great time to ask questions about the app or the code, or to discuss feature requests and give feedback.  The link is on the [[Home]] page.
