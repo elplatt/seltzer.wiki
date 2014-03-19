@@ -14,6 +14,8 @@
 3. Pull requests should be reviewed and approved by someone other than the author.
 4. Contributors should add themselves to the CONTRIBUTORS file.
 5. All new features must be discussed on the dev list or weekly hangout before they are implemented.
+6. Pull requests should not mix changes to the core system and modules.
+7. Pull requests should not affect more than one module.
 
 ## Coding standards
 1. We follow [Drupal Coding Standards](http://drupal.org/coding-standards).
