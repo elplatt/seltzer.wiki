@@ -10,6 +10,9 @@ Features:
 Demo: http://elplatt.com/seltzertest  
 User: admin, Pass: beexcellent
 
+Instructional videos:
+https://www.youtube.com/channel/UCnFLCF_2ViHLc4i0HPr99tQ
+
 We're not currently having regular dev meetings, but the developer mailing list is active if you'd like to get involved.
 
 [[Info for Users]]  
