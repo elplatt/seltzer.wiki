@@ -7,7 +7,7 @@ Features:
 * Import/Export CSV data
 * Easy to add functionality with modules
 
-Demo: http://elplatt.com/seltzertest  
+Demo: http://demo.seltzercrm.org
 User: admin, Pass: beexcellent
 
 Instructional videos:
