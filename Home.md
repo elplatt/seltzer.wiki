@@ -10,7 +10,7 @@ Features:
 Demo: http://elplatt.com/seltzertest  
 User: admin, Pass: beexcellent
 
-Weekly hangout 7pm ET. [2014-04-10](https://plus.google.com/hangouts/_/calendar/ZWR3YXJkLmwucGxhdHRAZ21haWwuY29t.1k9lhu19vpiokvsnjathptlrbo)
+We're not currently having regular dev meetings, but the developer mailing list is active if you'd like to get involved.
 
 [[Info for Users]]  
 [[Get Involved]]  
