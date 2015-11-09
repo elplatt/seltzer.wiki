@@ -2,7 +2,7 @@
 2. Download the package by going to http://github.com/elplatt/seltzer and
 clicking the "ZIP" button.
    Or, if using the command line/terminal, type `wget https://github.com/elplatt/seltzer/archive/branch.zip` where "branch" is the branch you want to download.
-   You can also fetch it from git by using the following command - git clone https://github.com/elplatt/seltzer.git
+   You can also fetch it from git by using the following command - `git clone https://github.com/elplatt/seltzer.git`
 3. Unzip the downloaded package.
 4. Under seltzer/crm, copy config.sample.inc.php to config.inc.php,
 and modify it to reflect the settings for your database and organization.
