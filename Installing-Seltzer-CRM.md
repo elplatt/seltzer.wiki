@@ -25,11 +25,11 @@ and modify it to reflect the settings for your database and organization.
 - The following command assumes you've downloaded the zip/cloned the repo to a subdirectory of your home directory.  It copies the sample config file to a new config file and opens it in nano for editing  
 `cp seltzer/crm/config.sample.inc.php seltzer/crm/config.inc.php; nano seltzer/crm/config.inc.php`
 
-5. Upload the seltzer/crm directory to the document root of your webserver. Example: /var/www/html/crm. If you want to use a directory other than /crm, you will need to update $config_base_path in config.inc.php.
+5. Upload the `seltzer/crm`` directory to the document root of your webserver. Example: `/var/www/html/crm`. If you want to use a directory other than `/crm`, you will need to update `$config_base_path` in `config.inc.php`.
 
 6. Make sure PHP "magic quotes" are disabled (http://php.net/manual/en/security.magicquotes.disabling.php).
 
-7. Open a web browser and navigate to install.php in the crm directory. Example: http://yourserver.com/crm/install.php
+7. Open a web browser and navigate to `install.php` in the `crm` directory. Example: http://yourserver.com/crm/install.php
 
 8. Enter an email and choose a password for the admin user.
 
