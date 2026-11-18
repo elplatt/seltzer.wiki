@@ -4,7 +4,7 @@
 
     `mysql -u <username> -p`
     
-    `CREATE DATABASE seltzer-dev CHARACTER SET utf8 COLLATE utf8_general_ci;`  
+    `CREATE DATABASE seltzer-dev CHARACTER SET utf8mb4 COLLATE utf8mb4_uca1400_ai_ci;`  
     `CREATE USER 'seltzer-dev'@'localhost' IDENTIFIED BY '<password>';`  
     `GRANT ALL PRIVILEGES ON seltzer-dev . * TO 'seltzer-dev'@'localhost';`  
     
