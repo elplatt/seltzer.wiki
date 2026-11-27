@@ -16,7 +16,7 @@
 clicking the "ZIP" button.
 - Or, if using the command line/terminal, type `wget https://github.com/elplatt/seltzer/archive/"branch".zip` where "branch" is the branch you want to download.
 - You can also fetch it from git by using the following command - `git clone --branch "branch" https://github.com/elplatt/seltzer.git`, again where "branch" is the branch you want to download.
-- Running `git clone https://github.com/elplatt/seltzer.git` will clone the master branch.
+- Running `git clone https://github.com/elplatt/seltzer.git` will clone the main branch.
 
 3. Unzip the downloaded package if necessary.
 
